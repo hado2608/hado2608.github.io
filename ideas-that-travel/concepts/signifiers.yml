@@ -1,0 +1,19 @@
+---
+title: Signifiers
+field: interaction
+note: |-
+  Any cue you can perceive that tells you what to do or what's going on, whether someone put it there on purpose or not. A label on a door is one. So is a worn path across the grass.
+
+  Norman's advice is to design these, because people act on what they can see.
+people:
+  - Don Norman
+pictures:
+  - file: signifiers.webp
+    shows: Two doors that open the same way, one with a flat plate and one with a handle
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Signifiers, not affordances, Don Norman, 2008
+    url: "https://jnd.org/signifiers-not-affordances/"
+---

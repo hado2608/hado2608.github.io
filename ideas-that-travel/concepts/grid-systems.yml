@@ -1,0 +1,22 @@
+---
+title: Grid systems
+field: form
+note: |-
+  A shared structure of columns and modules that decides where things can go, so separate pages and parts belong together. Müller-Brockmann saw it as a way of thinking as much as a layout tool: clear, rational and open to checking.
+people:
+  - Josef Müller-Brockmann
+connects:
+  - to: Pattern language
+    why: Both offer decisions you can reuse to keep the parts true to the whole.
+pictures:
+  - file: grid-systems.webp
+    shows: One modular grid holding a headline, a picture and three columns of text
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Grid and design philosophy, Josef Müller-Brockmann, 1981
+    url: "https://openlab.citytech.cuny.edu/langecomd3504fa2019/files/2018/10/MullerBrockmann_Grid_Des-Phil.pdf"
+  - title: Grid (graphic design), Wikipedia
+    url: "https://en.wikipedia.org/wiki/Grid_(graphic_design)"
+---

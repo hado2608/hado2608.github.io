@@ -1,0 +1,27 @@
+---
+title: Fitts's law
+field: interaction
+note: |-
+  The time to reach a target depends on how far away it is and how big it is. Near and large is quick, far and small is slow.
+
+  Fitts found it with hand movements in 1954. In 1978 a study of pointing devices showed that the mouse follows it too.
+people:
+  - Paul Fitts
+  - Stuart Card
+connects:
+  - to: Hick's law
+    why: "Both predict time: one for deciding, one for reaching."
+  - to: Signifiers
+    why: People have to notice a target before its size and distance matter.
+pictures:
+  - file: fittss-law.webp
+    shows: "One pointer and two targets: near and large, far and small"
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Fitts' law as a research and design tool, I. Scott MacKenzie, 1992
+    url: "https://www.yorku.ca/mack/hci1992.html"
+  - title: Card, English and Burr, 1978
+    url: "https://cs303.stanford.edu/papers/CardEnglishBurr-1978.pdf"
+---

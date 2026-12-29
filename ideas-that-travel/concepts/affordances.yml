@@ -1,0 +1,25 @@
+---
+title: Affordances
+field: interaction
+note: |-
+  What a thing lets a particular person do. It's a relationship and not a property: a ledge at knee height is a seat for an adult and a wall for a toddler.
+
+  For Gibson an affordance exists whether or not anyone notices it. Norman used the word for the ones people can perceive.
+people:
+  - James J. Gibson
+  - Don Norman
+connects:
+  - to: Pattern language
+    why: Both describe a fit between people and the place they act in.
+  - to: Signifiers
+    why: An affordance is what's possible. A signifier is how you find out.
+pictures:
+  - file: affordances.webp
+    shows: The same ledge beside a tall figure and a small one
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Signifiers, not affordances, Don Norman, 2008
+    url: "https://jnd.org/signifiers-not-affordances/"
+---

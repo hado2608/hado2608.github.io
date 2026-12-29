@@ -1,0 +1,24 @@
+---
+title: Chunking
+field: mind
+note: |-
+  Memory holds a handful of chunks, not a fixed amount of information, so grouping things into familiar units lets people hold more. Miller put the number near seven in 1956. Later work puts it closer to four.
+people:
+  - George A. Miller
+connects:
+  - to: Cognitive load
+    why: Chunks fit more into the same small working memory.
+  - to: Gestalt principles
+    why: Grouping things on the page helps people group them in memory.
+pictures:
+  - file: chunking.webp
+    shows: Ten digits in a row, then the same ten in three groups
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: The magical number seven, plus or minus two, George A. Miller, 1956
+    url: "https://pubmed.ncbi.nlm.nih.gov/13310704/"
+  - title: Miller's magical number seven, Simply Psychology
+    url: "https://www.simplypsychology.org/miller.html"
+---

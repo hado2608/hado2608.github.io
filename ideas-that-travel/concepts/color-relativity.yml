@@ -1,0 +1,24 @@
+---
+title: Color relativity
+field: perception
+note: |-
+  We almost never see a color as it physically is, because the colors around it change it. Albers taught this by making one color look like two.
+
+  It matters anywhere a color has to mean the same thing in two places.
+people:
+  - Josef Albers
+connects:
+  - to: Gestalt principles
+    why: In both, what you see depends on the whole field and not the part alone.
+  - to: Signifiers
+    why: A color cue works only against the colors around it.
+pictures:
+  - file: color-relativity.webp
+    shows: The two small squares are the same color
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Interaction of Color at 50, The Marginalian
+    url: "https://www.themarginalian.org/2013/08/16/interaction-of-color-josef-albers-50th-anniversary/"
+---

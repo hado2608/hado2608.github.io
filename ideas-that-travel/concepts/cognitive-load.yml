@@ -1,0 +1,24 @@
+---
+title: Cognitive load
+field: mind
+note: |-
+  Working memory is small, so what a task asks of it matters. Some of the load comes from the subject itself. Some comes only from how it's presented, and that's the part design can remove.
+people:
+  - John Sweller
+connects:
+  - to: Conservation of complexity
+    why: Complexity the system doesn't take on becomes load on the person.
+  - to: Heuristic evaluation
+    why: "\"Recognition rather than recall\" is the heuristic that protects working memory."
+  - to: Progressive disclosure
+    why: Showing less at first leaves more attention for the task itself.
+pictures:
+  - file: cognitive-load.webp
+    shows: "The same subject presented two ways: one leaves room to spare, the other doesn't"
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: "Cognitive architecture and instructional design: 20 years later"
+    url: "https://link.springer.com/article/10.1007/s10648-019-09465-5"
+---

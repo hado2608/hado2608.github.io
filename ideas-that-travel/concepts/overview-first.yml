@@ -1,0 +1,20 @@
+---
+title: Overview first, details on demand
+field: interaction
+note: |-
+  Start with the whole, let people zoom and filter, and give details when they ask. Shneiderman offered it as a starting point for visual search tools. This map follows it.
+people:
+  - Ben Shneiderman
+connects:
+  - to: Progressive disclosure
+    why: Both begin with the essentials and give detail on request.
+pictures:
+  - file: overview-first.webp
+    shows: A field of dots, a zoomed part of it, and the details of one
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: The Eyes Have It, Ben Shneiderman, University of Maryland
+    url: "https://drum.lib.umd.edu/items/cd983adb-568a-47d3-b43a-1d8d8b8c72f4/full"
+---

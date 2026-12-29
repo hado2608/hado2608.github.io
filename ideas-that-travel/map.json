@@ -1,0 +1,19 @@
+---
+layout: null
+# GitHub Pages fills this in from the files in concepts/ and people/. Only change the lines up here.
+open_on: concepts
+repo: hado2608/hado2608.github.io
+branch: main
+---
+{%- assign here = page.path | remove: 'map.json' -%}
+{%- assign concepts_at = here | append: 'concepts/' -%}
+{%- assign people_at = here | append: 'people/' -%}
+{
+"site": {"repo": {{ page.repo | jsonify }}, "branch": {{ page.branch | jsonify }}, "folder": {{ here | append: '|' | remove: '/|' | remove: '|' | jsonify }}, "open_on": {{ page.open_on | jsonify }}},
+"concepts": [
+{% for p in site.pages %}{% if p.path contains concepts_at %}{"id": {{ p.name | remove: '.yml' | jsonify }}, "title": {{ p.title | jsonify }}, "field": {{ p.field | jsonify }}, "note": {{ p.note | jsonify }}, "people": {{ p.people | jsonify }}, "connects": {{ p.connects | jsonify }}, "pictures": {{ p.pictures | jsonify }}, "sources": {{ p.sources | jsonify }}},
+{% endif %}{% endfor %}null],
+"people": [
+{% for p in site.pages %}{% if p.path contains people_at %}{"id": {{ p.name | remove: '.yml' | jsonify }}, "title": {{ p.title | jsonify }}, "note": {{ p.note | jsonify }}, "sources": {{ p.sources | jsonify }}},
+{% endif %}{% endfor %}null]
+}

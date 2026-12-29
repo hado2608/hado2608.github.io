@@ -1,0 +1,22 @@
+---
+title: Progressive disclosure
+field: interaction
+note: |-
+  Show the few things most people need first, and the rest when they ask for it. Newcomers make fewer mistakes, and experts don't have to scan past options they rarely use. A print dialog is the classic case.
+
+  It travels well: a menu, a museum label or a good explanation can all open small and go deeper.
+people:
+  - Jakob Nielsen
+connects:
+  - to: Signifiers
+    why: A hidden layer needs a visible cue that there's more to open.
+pictures:
+  - file: progressive-disclosure.webp
+    shows: One panel opening in three steps, each showing more than the last
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Progressive disclosure, Jakob Nielsen, 2006
+    url: "https://www.nngroup.com/articles/progressive-disclosure/"
+---

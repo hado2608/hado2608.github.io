@@ -1,0 +1,21 @@
+---
+title: Hick's law
+field: mind
+note: |-
+  The more choices there are, and the more complex they are, the longer it takes to decide. Hick and Hyman measured it in 1952 with reaction times.
+people:
+  - William Edmund Hick
+  - Ray Hyman
+connects:
+  - to: Progressive disclosure
+    why: Fewer options in view at each step makes each choice quicker.
+pictures:
+  - file: hicks-law.webp
+    shows: Decision time rising as the number of choices doubles, a sketch and not measured data
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Hick's law, Laws of UX
+    url: "https://lawsofux.com/hicks-law/"
+---

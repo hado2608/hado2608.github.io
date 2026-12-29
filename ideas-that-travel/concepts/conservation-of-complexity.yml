@@ -1,0 +1,22 @@
+---
+title: Conservation of complexity
+field: systems
+note: |-
+  Every system has some complexity that can't be removed, only moved. The question is who deals with it: the people who build the thing, or everyone who uses it.
+
+  Also called Tesler's law.
+people:
+  - Larry Tesler
+connects:
+  - to: Progressive disclosure
+    why: Hiding an option moves its complexity to a later step. It doesn't remove it.
+pictures:
+  - file: conservation-of-complexity.webp
+    shows: Three versions of one product with the same total, split differently between system and person
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Tesler's law, Laws of UX
+    url: "https://lawsofux.com/teslers-law/"
+---

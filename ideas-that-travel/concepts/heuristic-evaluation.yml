@@ -1,0 +1,27 @@
+---
+title: Heuristic evaluation
+field: method
+note: |-
+  A few people each check a design against a short list of usability principles, on their own, then compare notes. Three to five people is the usual advice, because each one misses problems that others catch.
+
+  Also called heuristic analysis.
+people:
+  - Jakob Nielsen
+  - Rolf Molich
+connects:
+  - to: Pattern language
+    why: Both turn experience into short, named rules that other people can apply.
+  - to: Progressive disclosure
+    why: It answers the heuristic on minimalist design, where rarely needed information competes with what matters.
+pictures:
+  - file: heuristic-evaluation.webp
+    shows: "Four evaluators, eight problems: each finds a different set, and together they find nearly all"
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: How to conduct a heuristic evaluation, Kate Moran and Kelley Gordon, 2023
+    url: "https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/"
+  - title: "10 usability heuristics, Jakob Nielsen, 1994"
+    url: "https://www.nngroup.com/articles/tenusability-heuristics/"
+---

@@ -1,0 +1,21 @@
+---
+title: Pattern language
+field: systems
+note: |-
+  A pattern names a problem that keeps coming back and offers a solution you can adapt. Linked together, patterns form a language, from a whole town down to a window seat.
+
+  Written for buildings, it went on to shape software design patterns and the first wiki.
+people:
+  - Christopher Alexander
+  - Sara Ishikawa
+  - Murray Silverstein
+pictures:
+  - file: pattern-language.webp
+    shows: "Patterns linked across three scales: town, building and room"
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: A Pattern Language, Wikipedia
+    url: "https://en.wikipedia.org/wiki/A_Pattern_Language"
+---
