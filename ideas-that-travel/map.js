@@ -1,4 +1,4 @@
-/* Ideas that travel: a map of design concepts, the people behind them and the links between them.
+/* Design ideas: a map of design concepts, the people behind them and the links between them.
    Plain code, no build step. Every concept is one file in concepts/, every person one in people/, every picture
    one in images/. GitHub Pages gathers them into map.json, which this page reads. See README.md. */
 {
@@ -402,7 +402,7 @@ function toggleList(on) { document.body.classList.toggle('listing', on); $('show
 
 function matches() {
   const q = query.trim().toLowerCase(), hit = s => (s || '').toLowerCase().includes(q);
-  const c = list('concepts').filter(c => !q || hit(c.name) || hit(c.note) || hit(FIELDS[fieldOf(c)].name) || peopleOf(c).some(p => hit(p.name))).map(c => ({ key: keyC(c.id), item: c }));
+  const c = list('concepts').filter(c => !q || hit(c.name) || hit(c.note) || (c.checklist?.items || []).some(i => hit(i.name)) || hit(FIELDS[fieldOf(c)].name) || peopleOf(c).some(p => hit(p.name))).map(c => ({ key: keyC(c.id), item: c }));
   const p = list('people').filter(p => !q || hit(p.name) || hit(p.note)).map(p => ({ key: keyP(p.id), item: p }));
   return [...c, ...p];
 }
@@ -457,9 +457,35 @@ function conceptView(key, peek) {
     poster(key, closeBtn()), h('h2', null, c.name),
     h('p', { class: 'meta' }, FIELDS[fieldOf(c)].name),
     c.note ? h('p', { class: 'note' }, c.note) : null,
+    checklist(c),
     (c.images || []).map(im => shot(im)),
     who.length ? h('div', { class: 'block' }, h('h3', null, 'People'), h('div', { class: 'chips' }, who.map(p => h('button', { type: 'button', class: 'chip', onclick: () => open(keyP(p.id)) }, swatchOf(keyP(p.id), 28), p.name)))) : null,
     connects, sources(c), actions(key)];
+}
+/* A list to check a design against, inside an entry. Ticks belong to whoever is looking: they stay in this browser. */
+const kept = (name, value) => { try { if (value === undefined) return JSON.parse(localStorage.getItem(name)); value ? localStorage.setItem(name, JSON.stringify(value)) : localStorage.removeItem(name); } catch {} return null; };
+const ticks = new Map();   // concept id -> names of the ticked items
+const ticksOf = id => { if (!ticks.has(id)) ticks.set(id, new Set([kept('map-checks:' + id) || []].flat())); return ticks.get(id); };
+function checklist(c) {
+  const l = c.checklist, on = ticksOf(c.id); if (!l) return null;
+  const count = h('p', { class: 'small', role: 'status' }), url = httpsUrl(l.url);
+  const boxes = l.items.map(i => h('input', { type: 'checkbox', onchange: e => { e.target.checked ? on.add(i.name) : on.delete(i.name); draw(); } }));
+  const clear = h('button', { type: 'button', class: 'btn', onclick: () => {
+    const was = [...on]; on.clear(); draw(); boxes[0].focus({ preventScroll: true });
+    toast('Ticks cleared.', 'Undo', () => { was.forEach(name => on.add(name)); draw(); if (!block.isConnected) drawRail(true); });
+  } }, 'Clear');
+  const block = h('div', { class: 'block checks' }, h('h3', null, l.title), l.intro ? h('p', { class: 'small soft' }, l.intro) : null,
+    l.source || url ? h('p', { class: 'small soft', style: 'margin-top:6px' }, 'Source: ', url ? h('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, l.source || new URL(url).hostname) : l.source) : null,
+    h('div', { class: 'checkbar' }, count, clear),
+    h('ol', null, l.items.map((i, n) => h('li', null, h('label', null, boxes[n], h('span', null, h('span', { class: 'name' }, `${n + 1}. ${i.name}`), i.asks ? h('span', { class: 'asks' }, i.asks) : null)), i.file ? shot({ file: i.file, alt: i.shows, w: 1200, h: 800 }, true) : null))),
+    h('p', { class: 'small soft' }, 'Your ticks are kept in this browser only.'));
+  function draw() {
+    l.items.forEach((i, n) => { boxes[n].checked = on.has(i.name); });
+    const done = boxes.filter(b => b.checked).length; count.textContent = `${done} of ${l.items.length} checked`; clear.disabled = !done;
+    kept('map-checks:' + c.id, on.size ? [...on] : null);
+  }
+  draw();
+  return block;
 }
 function personView(key, peek) {
   const p = get(key), mine = conceptsOf(p.id), near = new Map();
@@ -474,11 +500,11 @@ function personView(key, peek) {
     sources(p), actions(key)];
 }
 const pictureUrl = im => im.preview || 'images/' + encodeURIComponent(im.file);
-function shot(im) {
+function shot(im, bare) {   // bare: no words under the picture, they show once it's enlarged
   const img = h('img', { src: pictureUrl(im), alt: im.alt || '', loading: 'lazy', width: im.w, height: im.h });
   img.addEventListener('error', () => img.closest('figure')?.replaceWith(h('p', { class: 'soft small', style: 'margin-top:12px' }, `A picture couldn't be loaded${im.alt ? ': ' + im.alt : '.'}`)));
-  return h('figure', null, h('button', { type: 'button', 'aria-label': 'Enlarge picture' + (im.alt ? ': ' + im.alt : ''), onclick: () => { $('lightimg').src = img.src; $('lightimg').alt = im.alt || ''; $('light').showModal(); } }, img),
-    im.alt || im.credit ? h('figcaption', null, [im.alt, im.credit].filter(Boolean).map(s => s.replace(/\.?$/, '.')).join(' ')) : null);
+  return h('figure', null, h('button', { type: 'button', 'aria-label': 'Enlarge picture' + (im.alt ? ': ' + im.alt : ''), onclick: () => { $('lightimg').src = img.src; $('lightimg').alt = im.alt || ''; $('lightcap').textContent = bare && im.alt || ''; $('light').showModal(); } }, img),
+    !bare && (im.alt || im.credit) ? h('figcaption', null, [im.alt, im.credit].filter(Boolean).map(s => s.replace(/\.?$/, '.')).join(' ')) : null);
 }
 function actions(key) {
   if (!editing) return null;
@@ -501,7 +527,7 @@ function startEdit(kind, seed, id) {
   hot = null; steps = null; toggleList(false);
   if (kind === 'concept') draft = { kind, id: id || null, name: old?.name || '', field: old ? fieldOf(old) : 'interaction', note: old?.note || '',
     people: (old ? peopleOf(old) : []).map(p => ({ to: p.id, name: p.name })), links: (id ? linksOf(id) : []).filter(x => x.link.from === id).map(x => ({ to: x.other.id, name: x.other.name, why: x.link.why || '' })),
-    images: (old?.images || []).map(i => ({ ...i })), sources: src, ...seed };
+    images: (old?.images || []).map(i => ({ ...i })), checklist: old?.checklist || null, sources: src, ...seed };
   else draft = { kind, id: old && old.listed !== false ? id : null, name: old?.name || '', note: old?.note || '', sources: src, ...seed };
   if (!draft.sources.length) draft.sources.push({ title: '', url: '' });
   draft.was = plainDraft();
@@ -567,7 +593,8 @@ function drawForm() {
     const who = picker({ id: 'f-people', label: 'People', placeholder: 'Type a name, then Enter', noun: 'person', options: () => list('people').map(p => ({ name: p.name, to: p.id, key: keyP(p.id) })), chosen: () => tokens(d.people, keyP) });
     who.onpick = o => { d.people.push({ to: o.to || null, name: o.name }); };
     const inbound = d.id ? linksOf(d.id).filter(x => x.link.from !== d.id) : [];
-    parts.push(link.el, inbound.length ? h('p', { class: 'hint', style: 'margin-top:8px' }, 'Also connected from ' + inbound.map(x => x.other.name).join(', ') + '. Change those by editing them.') : null, who.el, picturesPart());
+    parts.push(link.el, inbound.length ? h('p', { class: 'hint', style: 'margin-top:8px' }, 'Also connected from ' + inbound.map(x => x.other.name).join(', ') + '. Change those by editing them.') : null, who.el, picturesPart(),
+      d.checklist ? h('p', { class: 'hint', style: 'margin-top:16px' }, `The checklist (${many(d.checklist.items.length, 'item')}) stays as it is. To change it, edit the file itself.`) : null);
   }
   const src = h('div'), drawSrc = () => src.replaceChildren(...d.sources.map((s, i) => h('div', { style: 'display:grid;gap:6px;margin-bottom:12px' }, bind(h('input', { class: 'input', id: `f-src-${i}`, value: s.title || '', placeholder: 'Title', 'aria-label': `Source ${i + 1} title` }), s, 'title'), bind(h('input', { class: 'input', id: `f-url-${i}`, value: s.url || '', placeholder: 'https://', inputmode: 'url', 'aria-label': `Source ${i + 1} link` }), s, 'url'))));
   drawSrc();
@@ -630,6 +657,10 @@ function fileText(d) {
     list('people', [...new Set(d.people.map(p => p.name.trim()))].map(n => '  - ' + quoted(n)));
     list('connects', d.links.flatMap(l => pairs({ to: l.name, why: l.why.trim() })));
     list('pictures', d.images.flatMap(i => pairs({ file: i.file, shows: (i.alt || '').trim(), credit: (i.credit || '').trim(), width: i.w, height: i.h })));
+    if (d.checklist) {
+      const { items, ...head } = d.checklist, lines = (o, pad, first = pad) => Object.entries(o).filter(([, v]) => v).map(([k, v], i) => `${i ? pad : first}${k}: ${quoted(v)}`);
+      out.push('checklist:', ...lines(head, '  '), '  items:', ...items.flatMap(i => lines(i, '      ', '    - ')));
+    }
   }
   list('sources', d.sources.flatMap(s => pairs(s)));
   return out.join('\n') + '\n---\n';
@@ -646,7 +677,7 @@ function save() {
   if (src.some(s => s.url && !httpsUrl(s.url))) { say('Source links need to start with https://'); return; }
   let id = d.id;
   if (!id) { const base = slug(name) || 'entry-' + Date.now().toString(36); id = base; for (let n = 2; store[kind].has(id) && store[kind].get(id).listed !== false; n++) id = `${base}-${n}`; }
-  const taken = new Set([...store.concepts.values()].flatMap(c => c.images.map(i => i.file))); for (const i of d.images || []) if (i.file) taken.add(i.file);
+  const taken = new Set([...store.concepts.values()].flatMap(c => [...c.images, ...(c.checklist?.items || [])].map(i => i.file))); for (const i of d.images || []) if (i.file) taken.add(i.file);
   for (const i of d.images || []) if (!i.file) { const ext = EXT[i.type]; let f = `${id}.${ext}`; for (let n = 2; taken.has(f); n++) f = `${id}-${n}.${ext}`; taken.add(f); i.file = f; }
   steps = { path: `${kind}/${id}.yml`, isNew: !d.id, text: fileText({ ...d, name, sources: src }), pictures: (d.images || []).filter(i => i.blob) };
   drawSteps(); $('rail').scrollTop = 0; $('rail').querySelector('h2').focus();
@@ -713,8 +744,12 @@ function read(data) {
   Object.assign(site, data.site || {}); unreadable = [];
   for (const p of named('people')) store.people.set(p.id, { id: p.id, name: text(p.title), note: text(p.note), sources: srcs(p.sources) });
   const person = n => { const t = text(n), k = t.toLowerCase(); if (!t) return null; const known = store.people.get(t) || [...store.people.values()].find(p => p.name.toLowerCase() === k) || store.people.get(ids(t)); if (known) return known.id; const id = ids(t) || t; store.people.set(id, { id, name: t, note: '', sources: [], listed: false }); return id; };
+  const checks = x => {   // a plain list of names works too
+    const from = Array.isArray(x) ? { items: x } : x || {}, items = rows(from.items).map(i => i && typeof i === 'object' ? i : { name: i }).map(i => ({ name: text(i.name), asks: text(i.asks), file: text(i.file), shows: text(i.shows) })).filter(i => i.name);
+    return items.length ? { title: text(from.title) || 'Checklist', intro: text(from.intro), source: text(from.source), url: text(from.url), items } : null;
+  };
   const found = named('concepts');
-  for (const c of found) store.concepts.set(c.id, { id: c.id, name: text(c.title), field: text(c.field).toLowerCase(), note: text(c.note), people: [...new Set(rows(c.people).map(person).filter(Boolean))], sources: srcs(c.sources),
+  for (const c of found) store.concepts.set(c.id, { id: c.id, name: text(c.title), field: text(c.field).toLowerCase(), note: text(c.note), people: [...new Set(rows(c.people).map(person).filter(Boolean))], sources: srcs(c.sources), checklist: checks(c.checklist),
     images: rows(c.pictures).map(i => typeof i === 'string' ? { file: i } : i).filter(i => text(i?.file)).map(i => ({ file: text(i.file), alt: text(i.shows), credit: text(i.credit), w: +i.width || undefined, h: +i.height || undefined })) });
   const concept = n => { const t = text(n), k = t.toLowerCase(); return store.concepts.has(t) ? t : [...store.concepts.values()].find(c => c.name.toLowerCase() === k)?.id || (store.concepts.has(ids(t)) ? ids(t) : null); };
   for (const c of found) for (const l of rows(c.connects)) {

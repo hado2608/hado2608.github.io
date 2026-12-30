@@ -1,4 +1,4 @@
-# Ideas that travel
+# Design ideas
 
 A map of design concepts, the people behind them, and why they connect.
 
@@ -51,6 +51,25 @@ sources:
 - `connects` works in both directions, so write each connection once, in either concept.
 - A name under `people` appears on the map by itself. Add a file in `people/` with `title`, `note` and `sources` to say more about them.
 - Put quotes around text that has a colon followed by a space.
+
+### Give a concept a checklist
+
+Add a `checklist` to its file, above `sources`. It shows in the sidebar with a box to tick for each item. `heuristic-evaluation.yml` has one. Only `name` is needed for an item.
+
+```yaml
+checklist:
+  title: The ten heuristics
+  intro: A line about the list
+  source: Where the list comes from
+  url: "https://example.org"
+  items:
+    - name: Error Prevention
+      asks: "The question to ask of a design"
+      file: a-picture-in-images.webp
+      shows: "What the picture shows"
+```
+
+Ticks stay in the browser of whoever made them. They are never sent anywhere. The Edit form keeps a checklist but can't change it, so change it in the file. Renaming an item forgets its ticks.
 
 If an entry doesn't show up, open the map with editing on: it names files it can't read. The repository's Actions tab shows whether the last update went through.
 

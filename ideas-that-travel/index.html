@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Ideas that travel</title>
+<title>Design ideas</title>
 <meta name="description" content="An interactive map of design concepts, the people behind them, and why they connect.">
 <meta name="author" content="Ha Do">
-<meta property="og:title" content="Ideas that travel">
+<meta property="og:title" content="Design ideas">
 <meta property="og:description" content="An interactive map of design concepts, the people behind them, and why they connect.">
 <meta property="og:type" content="website">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -75,6 +75,15 @@ figure button{display:block;width:100%;border-radius:12px;overflow:hidden;backgr
 img{display:block;max-width:100%}
 figure img{width:100%;height:auto}
 figcaption{font-size:14px;color:var(--soft);margin-top:6px}
+.checks ol{list-style:none;margin:0;padding:0}
+.checks li{padding:14px 0 18px;border-top:1px solid var(--line)}
+.checks li:first-child{border-top:0}
+.checks label{display:grid;grid-template-columns:22px minmax(0,1fr);gap:0 12px;align-items:start;cursor:pointer}
+.checks input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--ink);cursor:pointer}
+.checks .name{display:block;font-weight:500}
+.checks .asks{display:block;color:var(--soft);font-size:14px;line-height:1.4;margin-top:2px}
+.checkbar{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;padding:8px 0;background:var(--bg);border-bottom:1px solid var(--line)}
+.checkbar p{font-weight:500}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:4px 14px 4px 6px;border-radius:12px;background:var(--fill);font-size:15px}
 .chip:hover{background:var(--line)}
@@ -161,6 +170,8 @@ body[data-mode=edit] #rail{padding-bottom:0}
 dialog{border:0;padding:0;background:transparent;max-width:min(1200px,94vw);max-height:92vh;color:#fff}
 dialog::backdrop{background:#0c0f11e0}
 dialog img{max-width:100%;max-height:84vh;border-radius:12px}
+#lightcap{max-width:60ch;margin:10px auto 0;text-align:center}
+#lightcap:empty{display:none}
 dialog form{margin-top:10px;text-align:center}
 dialog .btn{color:var(--ink)}
 
@@ -195,7 +206,7 @@ dialog .btn{color:var(--ink)}
 <body data-mode="index">
 <div id="side">
   <header id="top">
-    <div class="row spread"><h1>Ideas that travel</h1></div>
+    <div class="row spread"><h1>Design ideas</h1></div>
     <div class="row spread">
       <div class="seg" role="group" aria-label="What the map shows">
         <button type="button" id="view-concepts" aria-pressed="true">Concepts</button>
@@ -217,7 +228,7 @@ dialog .btn{color:var(--ink)}
   <div id="zoom"><button type="button" class="btn" id="zoom-out" aria-label="Zoom out">−</button><button type="button" class="btn" id="zoom-in" aria-label="Zoom in">+</button><button type="button" class="btn" id="zoom-fit">Fit</button></div>
 </main>
 <div id="toast" role="status" hidden></div>
-<dialog id="light" aria-label="Picture"><img id="lightimg" alt=""><form method="dialog"><button class="btn">Close</button></form></dialog>
+<dialog id="light" aria-label="Picture"><img id="lightimg" alt=""><p id="lightcap" aria-hidden="true"></p><form method="dialog"><button class="btn">Close</button></form></dialog>
 <script src="map.js"></script>
 <noscript>This map needs JavaScript to draw itself.</noscript>
 </body>

@@ -19,9 +19,55 @@ pictures:
     credit: Original diagram
     width: 1200
     height: 800
+checklist:
+  title: The ten heuristics
+  intro: The names are as Nielsen Norman Group lists them. The questions and example pictures were made for this map.
+  source: Jakob Nielsen, Nielsen Norman Group
+  url: "https://www.nngroup.com/articles/ten-usability-heuristics/"
+  items:
+    - name: Visibility of System Status
+      asks: "Can people see what’s going on, soon after each thing they do?"
+      file: heuristic-01-visibility-of-system-status.webp
+      shows: An Upload button that shows no sign of working, next to one that counts 3 of 5 photos as they go
+    - name: Match Between the System and the Real World
+      asks: "Does it use the words its users would, in an order that makes sense to them?"
+      file: heuristic-02-match-with-the-real-world.webp
+      shows: A form labelled in database codes, next to one that asks for a street and a city
+    - name: User Control and Freedom
+      asks: "Is there an easy way out: cancel, go back, undo?"
+      file: heuristic-03-user-control-and-freedom.webp
+      shows: A question with Delete as its only answer, next to one with Back, Keep and Undo
+    - name: Consistency and Standards
+      asks: "Do the same words, looks and places mean the same thing everywhere, here and in other products?"
+      file: heuristic-04-consistency-and-standards.webp
+      shows: One action called Save, Done and Submit in three styles, next to the same Save button in the same place each time
+    - name: Error Prevention
+      asks: "Does it head off mistakes, and check before anything risky?"
+      file: heuristic-05-error-prevention.webp
+      shows: A date box that takes the 31st of February, next to a calendar where only free days can be picked
+    - name: Recognition Rather than Recall
+      asks: "Are the choices in view, so nobody has to remember them?"
+      file: heuristic-06-recognition-rather-than-recall.webp
+      shows: A box that wants a project number typed from memory, next to a list of projects with pictures and names
+    - name: Flexibility and Efficiency of Use
+      asks: "Can regulars go faster, without making it harder for newcomers?"
+      file: heuristic-07-flexibility-and-efficiency.webp
+      shows: A menu with no shortcuts, next to the same menu showing the keys for each action
+    - name: Aesthetic and Minimalist Design
+      asks: "Does everything on the screen earn its place?"
+      file: heuristic-08-aesthetic-and-minimalist-design.webp
+      shows: A screen crowded with banners, tiles and buttons, next to one picture, one title and one button
+    - name: Help Users Recognize, Diagnose, and Recover from Errors
+      asks: "Does each error say in plain words what went wrong and how to fix it?"
+      file: heuristic-09-help-with-errors.webp
+      shows: "An error code with an OK button, next to a message that says the @ is missing and offers the fix"
+    - name: Help and Documentation
+      asks: "Is help easy to find, short, and about the task at hand?"
+      file: heuristic-10-help-and-documentation.webp
+      shows: A 412-page manual, next to three steps that open beside the task
 sources:
   - title: How to conduct a heuristic evaluation, Kate Moran and Kelley Gordon, 2023
     url: "https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/"
   - title: "10 usability heuristics, Jakob Nielsen, 1994"
-    url: "https://www.nngroup.com/articles/tenusability-heuristics/"
+    url: "https://www.nngroup.com/articles/ten-usability-heuristics/"
 ---
