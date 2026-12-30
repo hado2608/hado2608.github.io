@@ -1,0 +1,27 @@
+---
+title: Wicked problems
+field: systems
+note: |-
+  Some problems have no final definition, no clear end and no right answer, only better and worse ones. Street crime is like this. A chess puzzle isn't.
+
+  How you explain a wicked problem already points to how you'll solve it, so treat the brief as a first guess.
+people:
+  - Horst Rittel
+  - Melvin Webber
+connects:
+  - to: Framing
+    why: With no final definition, the frame you choose decides what gets solved.
+  - to: Near decomposability
+    why: A wicked problem resists a clean cut, because its parts keep pulling on each other.
+  - to: Pattern language
+    why: Patterns answer problems that keep coming back. A wicked one is different each time.
+pictures:
+  - file: wicked-problems.webp
+    shows: "Two problems: one runs from a start to an end, the other loops through itself and never closes"
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Dilemmas in a general theory of planning, Rittel and Webber, 1973
+    url: "https://www.ars.usda.gov/ARSUserFiles/21904/Others%20PDFs/Pol%20Sci%204p155.pdf"
+---

@@ -1,0 +1,29 @@
+---
+title: Double diamond
+field: method
+note: |-
+  Open up, then narrow down, twice. The first diamond finds the problem worth solving: discover, then define. The second finds an answer: develop, then deliver.
+
+  Try it: before you start a piece of work, say which of the four you're in. Opening up and narrowing down need different behavior, and mixing them is how good ideas get cut early. Going back is part of it.
+people:
+  - Richard Eisermann
+  - Béla H. Bánáthy
+connects:
+  - to: Frame creation
+    why: Frame creation is a slower, deeper way through the first diamond.
+  - to: Heuristic evaluation
+    why: A quick check for the second diamond, while designs are still easy to change.
+  - to: Sensemaking
+    why: Between discover and define is where the sense gets made.
+pictures:
+  - file: double-diamond.webp
+    shows: "Two diamonds side by side: discover and define, then develop and deliver"
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Framework for innovation, Design Council
+    url: "https://www.designcouncil.org.uk/resources/framework-for-innovation/"
+  - title: History of the Double Diamond, Design Council
+    url: "https://www.designcouncil.org.uk/resources/the-double-diamond/history-of-the-double-diamond/"
+---

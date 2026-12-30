@@ -1,0 +1,24 @@
+---
+title: Frame creation
+field: method
+note: |-
+  A way through problems that stay stuck because everyone sees them the same way. Kings Cross in Sydney was treating its nights out as a crime problem. Dorst's team treated them as a music festival, which pointed to night buses, guides and somewhere safe to wait.
+
+  Try it: name the conflict that keeps the problem stuck. List what the people around it care about, and look for themes they share. Finish "what if we treat this as if it were…", then follow where that leads.
+people:
+  - Kees Dorst
+connects:
+  - to: Framing
+    why: Schön described how framing works. Dorst made it a method in nine steps.
+pictures:
+  - file: frame-creation.webp
+    shows: "The same crowd twice: behind barriers, then under a string of lights"
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Frame creation, Dorst and Kokotovich, 2015
+    url: "https://opus.lib.uts.edu.au/bitstream/10453/41436/1/IASDR2015%20Dorst%20%26%20Kokotovich%20Final%20Paper%20186%20.pdf"
+  - title: Designer nights out, Kees Dorst, 2016
+    url: "https://theconversation.com/designer-nights-out-good-urban-planning-can-reduce-drunken-violence-52768"
+---

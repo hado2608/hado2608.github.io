@@ -1,0 +1,29 @@
+---
+title: Abductive reasoning
+field: mind
+note: |-
+  Reasoning from something surprising to a guess that would explain it. Deduction shows what must be true. Abduction only suggests what might be, and that's how a new idea gets in.
+
+  Designers do it whenever they look at messy research and ask "what if it's really about this?" It's still a guess, so the next step is to test it.
+people:
+  - Charles Sanders Peirce
+  - Jon Kolko
+connects:
+  - to: Affinity mapping
+    why: Naming a group is a guess at what its notes share. The method draws on Peirce.
+  - to: Frame creation
+    why: "A new frame is a guess: see it this way, and a way forward might follow."
+  - to: Heuristic evaluation
+    why: One guesses at what could be. The other checks what's already there.
+pictures:
+  - file: abductive-reasoning.webp
+    shows: A trail of steps that bends around nothing, then the same trail with a guess at what was in the way
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Peirce on abduction, Stanford Encyclopedia of Philosophy
+    url: "https://plato.stanford.edu/archives/sum2026/entries/abduction/peirce.html"
+  - title: Abductive thinking and sensemaking, Jon Kolko, 2010
+    url: "https://paul.zhdk.ch/pluginfile.php/110178/mod_label/intro/Kolko-2010.pdf"
+---

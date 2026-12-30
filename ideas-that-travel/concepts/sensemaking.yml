@@ -1,0 +1,32 @@
+---
+title: Sensemaking
+field: mind
+note: |-
+  Working out what's going on before the facts add up. You try a structure on what you know, see what won't fit, and change the structure. The leftovers are the useful part, because they show what the structure is missing.
+
+  Weick's point is that people settle for a story plausible enough to act on, not one that's proven.
+people:
+  - Karl Weick
+  - Daniel M. Russell
+  - Stuart Card
+connects:
+  - to: Abductive reasoning
+    why: Each new structure is a guess at what would explain the facts.
+  - to: Chunking
+    why: A good structure turns many loose facts into a few you can hold.
+  - to: Framing
+    why: Facts that won't fit are the sign that the frame needs to change.
+  - to: Gestalt principles
+    why: Both look for the whole that explains the parts.
+pictures:
+  - file: sensemaking.webp
+    shows: "The same facts three times: loose, with a straight line that misses some, then with a curve that fits them all"
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: The cost structure of sensemaking, Russell, Stefik, Pirolli and Card, 1993
+    url: "https://www.markstefik.com/wp-content/uploads/2014/04/1993-Cost-Structure-of-Sensemaking.pdf"
+  - title: Sensemaking, Wikipedia
+    url: "https://en.wikipedia.org/wiki/Sensemaking"
+---

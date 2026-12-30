@@ -1,0 +1,28 @@
+---
+title: Affinity mapping
+field: method
+note: |-
+  Put each observation on its own note, then move the notes until the ones that belong together sit together. The themes come from the notes and not from categories you had before. Also called the KJ method.
+
+  Try it: write one fact to a note. Group them before you label anything. Then give each group a sentence that says what it means, not only a topic. Keep the notes that fit nowhere.
+people:
+  - Jiro Kawakita
+connects:
+  - to: Gestalt principles
+    why: "Proximity does the work: notes that sit together get read together."
+  - to: How might we
+    why: Each named group can become a question.
+  - to: Sensemaking
+    why: It's sensemaking on a wall, where other people can move the pieces.
+pictures:
+  - file: affinity-mapping.webp
+    shows: Loose notes, then the same notes in three named groups with one left over
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Affinity diagramming, Rachel Krause and Kara Pernice, 2024
+    url: "https://www.nngroup.com/articles/affinity-diagram/"
+  - title: The KJ method, Raymond Scupin, 1997
+    url: "https://digitalcommons.lindenwood.edu/faculty-research-papers/32"
+---

@@ -1,0 +1,26 @@
+---
+title: How might we
+field: method
+note: |-
+  Turn what you've learned into a question with many possible answers. In the early 1970s a soap team stopped asking how to make a better green stripe, and asked how they might make a more refreshing soap.
+
+  Try it: write one question for each finding, about the result you want for people. If it already names a solution, widen it. If it could be about any product, narrow it.
+people:
+  - Min Basadur
+connects:
+  - to: Double diamond
+    why: It sits where the diamonds meet, and turns a defined problem into ideas.
+  - to: Framing
+    why: The question carries the frame, so a few new words change the answers.
+pictures:
+  - file: how-might-we.webp
+    shows: "Three questions as openings: too narrow lets one answer through, too broad loses them, the middle one holds several"
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: The surprising power of asking how might we, Warren Berger
+    url: "https://amorebeautifulquestion.com/beginning-great-questions-how-might/"
+  - title: How might we questions, Maria Rosala, 2021
+    url: "https://www.nngroup.com/articles/how-might-we-questions/"
+---

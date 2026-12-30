@@ -1,0 +1,27 @@
+---
+title: Near decomposability
+field: systems
+note: |-
+  Complex things tend to have parts that are tied tightly inside and loosely to each other. That's what lets you break a big problem down.
+
+  Try it: list what the design has to do, and draw a line between any two needs that affect each other. Cut where the fewest lines cross, and work on one group at a time. Loose isn't zero, so put the groups back together and check.
+people:
+  - Herbert A. Simon
+  - Christopher Alexander
+connects:
+  - to: Chunking
+    why: Both split something big into units that hold together on their own.
+  - to: Pattern language
+    why: Alexander drew a diagram for each loosely tied group, and later called the diagrams patterns.
+pictures:
+  - file: near-decomposability.webp
+    shows: Three groups with many links inside and few between, cut apart where the links are fewest
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: The architecture of complexity, Herbert A. Simon, 1962
+    url: "https://homes.cs.washington.edu/~ztatlock/599z-17sp/papers/complexity-simon-62.pdf"
+  - title: Notes on Notes on the Synthesis of Form, Richard P. Gabriel
+    url: "https://www.dreamsongs.com/Files/NotesOnNotesPresentation.pdf"
+---

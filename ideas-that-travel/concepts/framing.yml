@@ -1,0 +1,24 @@
+---
+title: Framing
+field: mind
+note: |-
+  A situation doesn't arrive as a problem. You make it one by choosing what to pay attention to and what to leave out. Schön called this problem setting, and it comes before problem solving.
+
+  Reframing is making that choice again on purpose. A slow elevator can be a speed problem or a waiting problem, and the second one might only need a mirror.
+people:
+  - Donald Schön
+connects:
+  - to: Color relativity
+    why: The same facts read differently in another frame, as a color does on another ground.
+pictures:
+  - file: framing.webp
+    shows: One person waiting for one elevator, with a frame around the elevator and another around the wait
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Reviewing the concept of design frames, Kelly and Gero, 2022
+    url: "https://www.cambridge.org/core/product/F7F29E374FDC7FF867918F429A9203F2/core-reader"
+  - title: Are you solving the right problems?, Thomas Wedell-Wedellsborg, 2017
+    url: "https://www.aspeninstitute.org/wp-content/uploads/2026/06/Are-You-Solving-the-Right-Problems_-Thomas-Wedell-Wedellsborg.pdf"
+---

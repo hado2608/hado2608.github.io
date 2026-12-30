@@ -1,0 +1,28 @@
+---
+title: Abstraction ladder
+field: method
+note: |-
+  Any problem can be put more broadly or more narrowly, and the brief you were given is only one rung.
+
+  Try it: write the problem in the middle of a page. Ask why it matters to climb, and ask how to come down. "Design a better can opener" climbs to "get the soup out of the can", and from there a can opener is only one answer. Work from the rung that's wide enough to surprise you and still yours to change.
+people:
+  - S. I. Hayakawa
+connects:
+  - to: Framing
+    why: Each rung is another frame for the same problem.
+  - to: How might we
+    why: Climb or come down until the question is the right size to ask.
+  - to: Overview first, details on demand
+    why: Both move between the whole and the detail, and keep the way back.
+pictures:
+  - file: abstraction-ladder.webp
+    shows: "A ladder with three versions of one problem: why leads up, how leads down"
+    credit: Original diagram
+    width: 1200
+    height: 800
+sources:
+  - title: Abstraction laddering, Untools
+    url: "https://www.untools.co/abstraction-laddering"
+  - title: Ladder of abstraction, Toolshero
+    url: "https://www.toolshero.com/communication-methods/ladder-of-abstraction/"
+---
