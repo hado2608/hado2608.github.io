@@ -1,14 +1,34 @@
 ---
-title: Grid systems
+title: Swiss grid
 field: form
 note: |-
-  A shared structure of columns and modules that decides where things can go, so separate pages and parts belong together. Müller-Brockmann saw it as a way of thinking as much as a layout tool: clear, rational and open to checking.
+  Columns and modules decide where things can go, with sans serif type, asymmetric layouts and no ornament. Designers in Zurich championed it, and the style became known worldwide in the 1950s and 60s. Müller-Brockmann saw the grid as a way of thinking as much as a layout tool.
+
+  Grids are older than the Swiss style, and these five types are used far beyond it.
+
+  Manuscript: one block of text with margins around it. For long reading, like a book or a blog post.
+
+  Column: the page split into vertical strips. For content that varies, like a magazine or a 12-column web page.
+
+  Modular: columns crossed by rows, so every box matches. For many things of one kind, like a product listing.
+
+  Hierarchical: areas sized by importance. For pages where one thing matters most, like a news home page.
+
+  Baseline: evenly spaced lines that type sits on, used with any of the others. For keeping text level across columns, like the 4 dp steps in Material Design.
+
+  The golden ratio isn't a sixth type. It's a proportion, about 1 to 1.618, for sizing the parts of a grid, like a wide content column beside a narrower sidebar. Studies are split on whether people find it more pleasing, so treat it as a starting point, not a rule.
 people:
   - Josef Müller-Brockmann
+  - Max Bill
 connects:
   - to: Pattern language
     why: Both offer decisions you can reuse to keep the parts true to the whole.
 pictures:
+  - file: grid-types.webp
+    shows: Five small pages, one for each type of grid, and a sixth split by the golden ratio
+    credit: Original diagram
+    width: 1200
+    height: 800
   - file: grid-systems.webp
     shows: One modular grid holding a headline, a picture and three columns of text
     credit: Original diagram
@@ -17,6 +37,24 @@ pictures:
 sources:
   - title: Grid and design philosophy, Josef Müller-Brockmann, 1981
     url: "https://openlab.citytech.cuny.edu/langecomd3504fa2019/files/2018/10/MullerBrockmann_Grid_Des-Phil.pdf"
+  - title: Swiss style forever, House of Switzerland
+    url: "https://houseofswitzerland.org/swissstories/history/swiss-style-forever-story-graphic-design-tradition"
+  - title: International Style, Swiss National Library
+    url: "https://www.nb.admin.ch/snl/en/home/publications-research/dossiers/swiss-poster/international-style.html"
+  - title: Using grids in interface designs, Kelley Gordon, 2022
+    url: "https://nngroup.com/articles/using-grids-in-interface-designs"
+  - title: Grids in design, MasterClass
+    url: "https://www.masterclass.com/articles/grids-in-design"
+  - title: How to use grid systems, Interaction Design Foundation
+    url: "https://ixdf.org/literature/article/how-to-use-grid-systems"
+  - title: Metrics and keylines, Material Design
+    url: "https://m1.material.io/layout/metrics-keylines.html"
+  - title: Applying divine proportion to web design, Vitaly Friedman, 2008
+    url: "https://www.smashingmagazine.com/2008/05/applying-divine-proportion-to-web-design/"
+  - title: Aesthetic judgment of triangular shape, Jay Friedenberg, 2012
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3485848"
+  - title: The golden ratio as an ecological affordance, De Bartolo and others, 2021
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9787369/"
   - title: Grid (graphic design), Wikipedia
     url: "https://en.wikipedia.org/wiki/Grid_(graphic_design)"
 ---
